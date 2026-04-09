@@ -1,0 +1,41 @@
+{
+  "upperwear": [
+    {
+      "color": "navy blue",
+      "pattern": "solid",
+      "type": "shirt"
+    },
+    {
+      "color": "white",
+      "pattern": "solid",
+      "type": "t-shirt"
+    },
+    {
+      "color": "brick red",
+      "pattern": "solid",
+      "type": "top"
+    }
+  ],
+  "bottomwear": [
+    {
+      "color": "black",
+      "pattern": "solid",
+      "type": "jeans"
+    },
+    {
+      "color": "white",
+      "pattern": "solid",
+      "type": "pants"
+    },
+    {
+      "color": "blue",
+      "pattern": "solid",
+      "type": "jeans"
+    },
+    {
+      "color": "brick red",
+      "pattern": "checked",
+      "type": "dress"
+    }
+  ]
+}
